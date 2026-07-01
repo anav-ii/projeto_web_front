@@ -1,0 +1,84 @@
+#div-form{
+    width: 500px;
+    min-height: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgb(145, 102, 185);
+    border-radius: 8px;
+    font-family:'Courier New', Courier, monospace ;
+}
+
+h3{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+#form{
+    background-color: rgb(198, 157, 236);
+    padding: 10px;
+}
+
+label{
+    display: block;
+    margin: 10px 0px;
+    letter-spacing: 5px;
+    font-size: 1.2em;
+}
+
+.input-vlr01{
+    width: 400px;
+
+}
+
+.input-vlr01, .inpul-vlr02{
+    height: 40px;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 1.2em;
+}
+
+.inpul-vlr02{
+    width: 250px;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+textarea{
+    width: 400px;
+    height: 100px;
+    padding: 20px;
+    resize: none;
+}
+
+#div-btns{
+    margin: 20px 0px;
+    padding: 2px;
+}
+
+button{
+    width: 140px;
+    height: 30px;
+    cursor: pointer;
+}
+
+input::placeholder, textarea::placeholder{
+    color: rgb(198, 157, 236);
+    letter-spacing: 5px;
+}
+
+a:link{
+    font-family: courier;
+    text-decoration: none;
+    color: antiquewhite;
+    background-color:rgb(198, 157, 236);
+}
+
+a:hover{
+    color: antiquewhite;
+    background-color: rgb(198, 157, 236);
+}

@@ -4,10 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>projeto WEB HTML/CSS</title>
-    
+
     <link rel="stylesheet" href="../css/styler_formulario.css">
+    <link rel="shortcut icon" href="../imagens/logo.jpg" type="image/x-icon">
 </head>
 <body>
+    <div id="geral">
+        <a href="index.html">Página inicial</a> | <a href="/paginas/texto.html">Texto</a> |
+        <a href="paginas/outros/texto_especial.html">Texto Especial</a> |
+        <a href="paginas/listas.html">Listas</a> | <a href="paginas/imagens.html">Imagens</a> |
+        <a href="formulario.html">Formulario</a>
+    </div>
+
     <div id="div-form">
         <h3>Formulário</h3>
         <form name="form" id="form" method="post">
@@ -53,9 +61,12 @@
             <label for="comentario">Comentário</label>
             <textarea name="comentario" id="comentario" placeholder="Informe seu comentário" required></textarea>
 
-            <button type="submit" id="btn-enviar">Enviar</button>
-            <button tyoe="reset" id="btn-limpar">Limpar</button>
-            <button id="btn">Botão</button>
+            <div id="div-btns">
+                <button type="submit" id="btn-enviar">Enviar</button>
+                <button tyoe="reset" id="btn-limpar">Limpar</button>
+                <button id="btn">Botão</button>
+            </div>
+            
 
         </form>
         
